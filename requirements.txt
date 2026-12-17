@@ -1,0 +1,5 @@
+pandas
+matplotlib
+sqlalchemy
+jupyter
+psycopg2-binary  # only needed for PostgreSQL

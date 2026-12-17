@@ -1,0 +1,92 @@
+{
+  "name": "FootwearShop",
+  "dataColors": [
+    "#2F4858",
+    "#B07D52",
+    "#8A9BA8",
+    "#6F7F65",
+    "#C9B8A6",
+    "#4F6D7A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#2F4858",
+  "textClasses": {
+    "label": {
+      "color": "#6B7280",
+      "fontFace": "Segoe UI",
+      "fontSize": 9
+    },
+    "callout": {
+      "color": "#1F2933",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 22
+    },
+    "title": {
+      "color": "#1F2933",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11
+    },
+    "header": {
+      "color": "#1F2933",
+      "fontFace": "Segoe UI Semibold"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "categoryAxis": [
+          {
+            "showAxisTitle": false,
+            "gridlineShow": false,
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#6B7280"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#ECEDEF"
+              }
+            },
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#6B7280"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#6B7280"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E9EBED"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
